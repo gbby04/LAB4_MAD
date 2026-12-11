@@ -1,7 +1,3 @@
-// FINAL TASK: remember the Light/Dark theme between app runs.
-// FlutterSecureStorage keeps the value encrypted. On Android the
-// encryption key lives in the Android Keystore, so other apps (and
-// someone reading the app's files) cannot read or change it.
 import 'package:flutter/material.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 

@@ -1,6 +1,3 @@
-// STAGE 3: full-screen camera using the official `camera` package.
-// Returns the photo as bytes (Uint8List) with Navigator.pop,
-// or null if the user closes it.
 import 'dart:typed_data';
 
 import 'package:camera/camera.dart';
@@ -56,8 +53,8 @@ class _CameraScreenState extends State<CameraScreen>
 
       final c = CameraController(
         _cameras[index],
-        ResolutionPreset.high, // about 1280x720: good quality, small file
-        enableAudio: false, // photos only, so no microphone permission
+        ResolutionPreset.high,
+        enableAudio: false,
         imageFormatGroup: ImageFormatGroup.jpeg,
       );
       await c.initialize(); // asks for camera permission the first time
